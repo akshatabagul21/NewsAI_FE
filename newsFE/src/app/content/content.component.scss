@@ -1,0 +1,164 @@
+.container-fluid {
+  padding: 20px;
+  background-color: #f5f7fb;
+}
+
+/* 📌 Sidebar */
+h2 {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.list-group-item {
+  border: none;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.list-group-item:hover {
+  background-color: #eef2ff;
+  transform: translateX(5px);
+}
+
+/* ✅ Selected item */
+.selectedItem {
+  background: linear-gradient(90deg, #6366f1, #8b5cf6);
+  color: white;
+  font-weight: 500;
+  box-shadow: 0 4px 10px rgba(99, 102, 241, 0.3);
+}
+
+/* 🧭 Header */
+.content-heading {
+  margin-bottom: 20px;
+  padding: 10px 0;
+  display: flex;
+  align-items: center;
+}
+
+/* 🔘 Filter buttons */
+.content-heading .btn {
+  border-radius: 20px;
+  margin-left: 10px;
+  padding: 6px 14px;
+  background-color: #e5e7eb;
+  border: none;
+  transition:  0.3s ease;
+}
+
+.content-heading .btn:hover {
+  background-color: #6366f1;
+  color: white;
+}
+
+/* 📰 Card styling */
+.card {
+  border: none;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* 🖼 Image */
+.card-img-top {
+  height: 180px;
+  object-fit: cover;
+}
+
+/* 🧾 Card content */
+.card-body {
+  padding: 14px;
+}
+
+/* 🏷 Title */
+.card-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* 📄 Content clamp */
+.card-text {
+  font-size: 14px;
+  color: #6b7280;
+
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* 🔗 Read more */
+.card-body a {
+  font-size: 15px;
+  color: black;
+  cursor: pointer;
+  text-decoration: none;
+}
+/* 🎯 Buttons inside card */
+.card .btn {
+  border-radius: 10px;
+  font-size: 13px;
+  padding: 6px 10px;
+  transition: all 0.2s ease;
+}
+.summarize {
+    border: 1px solid #6366f1 ;
+}
+.summarize:hover{
+    box-shadow: 0 1px 4px #4f46e5;
+}
+.card .btn-primary {
+  background: #6366f1;
+  border: none;
+}
+
+.card .btn-primary:hover {
+  background: #4f46e5;
+}
+
+/* ✨ Action buttons spacing */
+// .card .d-flex {
+//   gap: 8px;
+// }
+
+.col-md-9 {
+  height: 90vh;
+  overflow-y: auto;
+  padding-right: 10px;
+  overflow-x: hidden;
+}
+/* Sidebar sticky */
+.col-md-3 {
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  overflow-y: auto;
+  background: #f5f7fb;
+}
+.content-heading{
+    position: sticky;
+    top:0;
+    z-index: 10;
+      background: #f5f7fb;
+}
+// .readMore {
+//   cursor: pointer;
+//   color: #6366f1;
+//   font-size: 13px;
+//   text-decoration: none;
+//   transition: all 0.2s ease;
+// }
+
+.readMore:hover {
+  text-decoration: underline !important;
+  color: #4f46e5 !important;
+}
